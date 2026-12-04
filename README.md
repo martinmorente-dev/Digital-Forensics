@@ -35,7 +35,7 @@ Each tool is documented in its own folder inside [`tools/`](tools/).
 
 | Tool  | Description                                                                                        | Language | Status | Link                        |
 | ----- | -------------------------------------------------------------------------------------------------- | -------- | ------ | --------------------------- |
-| FOXDD | Forensic disk acquisition with `dd`, write protection, hash verification and optional compression. | Bash     | Stable | [foxdd](tools/Linux/foxdd/) |
+| FOXDD | Forensic disk acquisition with `dd`, write protection, hash verification and optional compression. | Bash     | Stable | [foxdd](./tools/Linux/foxdd/) |
 
 ## Areas Covered
 

@@ -1,3 +1,5 @@
+🌐 [Inglés](README.md) | [Español](README.es.md)
+
 # FOXDD
 
 **Herramienta de adquisición forense de discos y verificación mediante funciones hash**

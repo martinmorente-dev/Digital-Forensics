@@ -1,3 +1,5 @@
+🌐 [English](README.md) | [Spanish](README.es.md)
+
 # FOXDD
 
 **Forensic Disk Acquisition and Hash Verification Tool**
@@ -196,11 +198,11 @@ This provides software-based write protection and helps prevent accidental modif
 
 FOXDD supports three hash algorithms:
 
-| Algorithm | Usage |
-|---|---|
-| MD5 | Basic integrity comparison |
-| SHA-1 | Integrity comparison |
-| SHA-256 | Default and recommended option |
+| Algorithm | Usage                          |
+| --------- | ------------------------------ |
+| MD5       | Basic integrity comparison     |
+| SHA-1     | Integrity comparison           |
+| SHA-256   | Default and recommended option |
 
 For compressed images, FOXDD calculates the hash of the decompressed image content before comparing it with the original disk hash.
 
@@ -225,4 +227,3 @@ The author assumes no responsibility for data loss or unauthorized use resulting
 ## Author
 
 **martinmorente-dev alias XOF**
-

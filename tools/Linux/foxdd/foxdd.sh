@@ -27,7 +27,7 @@ warning() { echo -e "${GRAY}[WARNING] $*${NC}"; }
 
 # Check if it is executed with the right privileges
 if [[ $EUID -ne 0 ]]; then
-  err "This script needs to be executed as root (sudo ./forensics.sh)"
+  err "This script needs to be executed as root (sudo ./foxdd.sh)"
   exit 1
 fi
 
@@ -337,12 +337,12 @@ check_hash() {
 while true; do
   echo
   echo -e "${GREEN}============================================================${NC}"
-  echo -e "${OLIVE}   ███████╗ ██████╗ ██╗  ██╗██████╗ $██████╗ {NC}"
-  echo -e "${OLIVE}   ██╔════╝██╔═══██╗╚██╗██╔╝██╔══██╗$██╔══██╗{NC}"
-  echo -e "${OLIVE}   █████╗  ██║   ██║ ╚███╔╝ ██║  ██║$██║  ██║{NC}"
-  echo -e "${OLIVE}   ██╔══╝  ██║   ██║ ██╔██╗ ██║  ██║$██║  ██║{NC}"
-  echo -e "${OLIVE}   ██║     ╚██████╔╝██╔╝ ██╗██████╔╝$██████╔╝{NC}"
-  echo -e "${OLIVE}   ╚═╝      ╚═════╝ ╚═╝  ╚═╝╚═════╝ $╚═════╝ {NC}"
+  echo -e "${OLIVE}   ███████╗ ██████╗ ██╗  ██╗██████╗ ██████╗ ${NC}"
+  echo -e "${OLIVE}   ██╔════╝██╔═══██╗╚██╗██╔╝██╔══██╗██╔══██╗${NC}"
+  echo -e "${OLIVE}   █████╗  ██║   ██║ ╚███╔╝ ██║  ██║██║  ██║${NC}"
+  echo -e "${OLIVE}   ██╔══╝  ██║   ██║ ██╔██╗ ██║  ██║██║  ██║${NC}"
+  echo -e "${OLIVE}   ██║     ╚██████╔╝██╔╝ ██╗██████╔╝██████╔╝${NC}"
+  echo -e "${OLIVE}   ╚═╝      ╚═════╝ ╚═╝  ╚═╝╚═════╝ ╚═════╝ ${NC}"
   echo -e "${GREEN}============================================================${NC}"
   echo -e "${GRAY}                 FORENSIC DIVISION${NC}"
   echo -e "${GRAY}               DISK ACQUISITION SYSTEM${NC}"

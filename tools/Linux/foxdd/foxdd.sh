@@ -9,7 +9,7 @@
 #
 # Remember to give the file execute permission (chmod +x forensics.sh)
 #
-# Realized by mmorvar (Martin Morente Vargas)
+# Realized by martinmorente-dev alias XOF
 #===========================================================================
 
 GREEN='\e[32m'; RED='\e[31m'; YELLOW='\e[33m'; BLUE='\e[36m'; NC='\e[0m'
@@ -324,7 +324,7 @@ check_hash() {
 while true; do
 	echo
 	echo "=========================================="
-	echo "          ACQUISITION TOOL                "
+	echo "          FOXDD                           "
 	echo "=========================================="
 	echo "  1) New acquisition"
 	echo "  2) Check hash"

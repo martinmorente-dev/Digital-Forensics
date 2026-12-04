@@ -1,3 +1,5 @@
+🌐 [English](README.md) | [Spanish](README.es.md) | [Go back](https://github.com/martinmorente-dev/Cybersecurity)
+
 # Digital Forensics
 
 Central repository for digital forensics work: cases, developed tools, methodologies, and resources.
@@ -33,8 +35,8 @@ Each case is documented in its own folder inside [`cases/`](cases/).
 
 Each tool is documented in its own folder inside [`tools/`](tools/).
 
-| Tool  | Description                                                                                        | Language | Status | Link                        |
-| ----- | -------------------------------------------------------------------------------------------------- | -------- | ------ | --------------------------- |
+| Tool  | Description                                                                                        | Language | Status | Link                         |
+| ----- | -------------------------------------------------------------------------------------------------- | -------- | ------ | ---------------------------- |
 | FOXDD | Forensic disk acquisition with `dd`, write protection, hash verification and optional compression. | Bash     | Stable | [foxdd](./tools/Linux/foxdd) |
 
 ## Areas Covered

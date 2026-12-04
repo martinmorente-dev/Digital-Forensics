@@ -39,6 +39,15 @@ Each tool is documented in its own folder inside [`tools/`](tools/).
 | ----- | -------------------------------------------------------------------------------------------------- | -------- | ------ | ---------------------------- |
 | FOXDD | Forensic disk acquisition with `dd`, write protection, hash verification and optional compression. | Bash     | Stable | [foxdd](./tools/Linux/foxdd) |
 
+## Scripts
+
+Each script is documented in its own folder inside [`scripts/`](scripts/).
+
+| Script  | Description                                                                                        | Language | Status | Link                         |
+| ----- | -------------------------------------------------------------------------------------------------- | -------- | ------ | ---------------------------- |
+| Windows Write Bloquer | Windows Registry (.reg) scripts to enable or disable write protection for storage devices through the StorageDevicePolicies setting. | INI     | Stable | [Windows Write Bloquer](./scripts/Windows/Windows-WriteBloquer) |
+
+
 ## Areas Covered
 
 - **Disk Forensics:** Disk acquisition, imaging and integrity verification.
